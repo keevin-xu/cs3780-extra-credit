@@ -1,0 +1,39 @@
+{
+  "recognition": {
+    "parts": [
+      [
+        "aug_flip2",
+        0.1
+      ],
+      [
+        "wide_flip2",
+        0.9
+      ]
+    ],
+    "T": 0.9,
+    "tau": 0.9
+  },
+  "scorers": {
+    "vectors_clip": {
+      "image_only_rmse": 1.9837043203698768,
+      "leaderboard_estimate": 54.739915957597404,
+      "rmse_labeled": 1.9557075799852415,
+      "rmse_unlabeled": 2.045992874874915,
+      "known_id_rmse_labeled": 1.1201408072653218
+    },
+    "vectors_sigmoid": {
+      "image_only_rmse": 1.894365884686289,
+      "leaderboard_estimate": 56.77825658413897,
+      "rmse_labeled": 1.8666487591086183,
+      "rmse_unlabeled": 1.9559821022735584,
+      "known_id_rmse_labeled": 0.8950928182898592
+    },
+    "group_sigmoid": {
+      "image_only_rmse": 1.8889041787646033,
+      "leaderboard_estimate": 56.90287055331373,
+      "rmse_labeled": 1.8605741717754898,
+      "rmse_unlabeled": 1.951846566151468,
+      "known_id_rmse_labeled": 0.8889934135918556
+    }
+  }
+}
